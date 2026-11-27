@@ -1,4 +1,4 @@
-name: Integraci�n continua
+name: Integración continua
 on:
   push:
   pull_request:
@@ -10,21 +10,21 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: 1. Clonaci�n del repositorio
+      - name: 1. Clonación del repositorio
         uses: actions/checkout@v4
       - name: Preparar Node.js
         uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: 2. Instalaci�n de dependencias
+      - name: 2. Instalación de dependencias
         run: npm ci --no-audit --no-fund
-      - name: 3. Ejecuci�n de pruebas b�sicas
+      - name: 3. Ejecución de pruebas básicas
         run: npm test
-      - name: 4. Construcci�n del proyecto
+      - name: 4. Construcción del proyecto
         run: npm run build
-      - name: 5. Simulaci�n de despliegue
+      - name: 5. Simulación de despliegue
         run: npm run deploy
-      - name: Conservar construcci�n y simulaci�n
+      - name: Conservar construcción y simulación
         uses: actions/upload-artifact@v4
         with:
           name: aplicacion-construida

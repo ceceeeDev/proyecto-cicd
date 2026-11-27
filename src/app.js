@@ -25,7 +25,7 @@ function render() {
     row.append(check, title, remove); list.append(row);
   }
   document.querySelector('#empty').hidden = tasks.length > 0;
-  document.querySelector('#count').textContent = `${tasks.filter(t => !t.completed).length} pendientes � ${tasks.filter(t => t.completed).length} completadas`;
+  document.querySelector('#count').textContent = `${tasks.filter(t => !t.completed).length} pendientes · ${tasks.filter(t => t.completed).length} completadas`;
 }
 function save() {
   try { localStorage.setItem('mis-tareas', JSON.stringify(tasks)); error.textContent = ''; }

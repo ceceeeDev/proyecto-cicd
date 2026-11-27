@@ -4,8 +4,8 @@ import { addTask, toggleTask, removeTask } from '../src/tasks.js';
 test('agrega una tarea pendiente y elimina espacios', () => {
   assert.deepEqual(addTask([], '  Estudiar CI  ', 'a'), [{ id:'a', title:'Estudiar CI', completed:false }]);
 });
-test('rechaza una tarea vac�a', () => assert.throws(() => addTask([], '   '), /Escribe/));
-test('rechaza textos de m�s de 120 caracteres', () => assert.throws(() => addTask([], 'x'.repeat(121)), /120/));
+test('rechaza una tarea vacía', () => assert.throws(() => addTask([], '   '), /Escribe/));
+test('rechaza textos de más de 120 caracteres', () => assert.throws(() => addTask([], 'x'.repeat(121)), /120/));
 test('rechaza identificadores repetidos', () => assert.throws(() => addTask(addTask([], 'A', 'a'), 'B', 'a'), /repetido/));
 test('completa y vuelve a activar una tarea', () => {
   const tasks = addTask([], 'A', 'a');

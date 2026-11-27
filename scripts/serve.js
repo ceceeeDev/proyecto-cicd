@@ -9,4 +9,4 @@ createServer(async (req,res) => {
     const body = await readFile(new URL(`../dist/${file}`,import.meta.url));
     res.writeHead(200,{'Content-Type':types[file.split('.').pop()]}); res.end(body);
   } catch { res.writeHead(503); res.end('Ejecuta npm run build primero.'); }
-}).listen(3000,'127.0.0.1',() => console.log('Aplicaci�n: http://127.0.0.1:3000'));
+}).listen(3000,'127.0.0.1',() => console.log('Aplicación: http://127.0.0.1:3000'));

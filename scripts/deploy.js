@@ -6,4 +6,4 @@ await mkdir(target,{recursive:true});
 await cp(dist,target,{recursive:true});
 await writeFile(new URL('deployment.json',target), JSON.stringify({environment:'pruebas',simulated:true,date:new Date().toISOString()},null,2));
 console.log('Despliegue realizado correctamente en ambiente de pruebas');
-console.log('Simulaci�n local: archivos copiados en deploy-preview/.');
+console.log('Simulación local: archivos copiados en deploy-preview/.');
