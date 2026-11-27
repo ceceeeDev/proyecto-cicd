@@ -1,5 +1,6 @@
 pipeline {
     agent any
+    tools { nodejs 'Node22' }
     options { skipDefaultCheckout(true); timestamps(); disableConcurrentBuilds() }
     triggers { pollSCM('H/2 * * * *') }
     stages {

@@ -24,7 +24,7 @@ Abrir http://127.0.0.1:3000. También se puede abrir `dist/index.html` directame
 
 ## Jenkins
 
-El `Jenkinsfile` necesita un agente con Git, Node.js 22 y npm en PATH. Crear un trabajo de tipo Pipeline, seleccionar **Pipeline script from SCM**, Git, la URL de este repositorio, rama `*/main` y ruta `Jenkinsfile`. Ejecutar una primera construcción. A partir de ella se registra Poll SCM cada dos minutos; Jenkins debe permanecer encendido para detectar nuevos commits.
+El `Jenkinsfile` necesita los complementos Pipeline, Git y NodeJS. En **Manage Jenkins > Tools**, agregar una instalación NodeJS llamada exactamente `Node22`, seleccionar una versión 22.x y activar la instalación automática. Crear un trabajo de tipo Pipeline, seleccionar **Pipeline script from SCM**, Git, la URL de este repositorio, rama `*/main` y ruta `Jenkinsfile`. Ejecutar una primera construcción. A partir de ella se registra Poll SCM cada dos minutos; Jenkins debe permanecer encendido para detectar nuevos commits.
 
 Se incluyen comandos compatibles con agentes Windows y Linux. El agente debe disponer de Node.js: la imagen básica `jenkins/jenkins:lts` por sí sola no lo proporciona. `infra/Dockerfile` prepara una imagen con Node.js y plugins Pipeline y Git.
 
