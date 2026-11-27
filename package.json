@@ -1,0 +1,14 @@
+{
+  "name": "proyecto-cicd",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Gestor de tareas para demostrar CI con Jenkins y GitHub Actions",
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "node --test",
+    "build": "node scripts/build.js",
+    "deploy": "node scripts/deploy.js"
+  },
+  "engines": { "node": ">=22" }
+}

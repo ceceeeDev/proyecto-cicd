@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Mis tareas | Proyecto CI/CD</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<main>
+  <header><span class="eyebrow">PROYECTO DE INTEGRACION CONTINUA</span><h1>Un paso a la vez.</h1><p>Organiza tus pendientes y celebra lo que terminas.</p></header>
+  <section aria-label="Gestor de tareas">
+    <div class="section-title"><h2>Mis tareas</h2><span class="badge">Mi espacio</span></div>
+    <form><label for="title">�Qu� necesitas hacer?</label><div class="input-row"><input id="title" maxlength="120" placeholder="Ej.: Revisar el pipeline" autocomplete="off"><button type="submit">Agregar tarea</button></div></form>
+    <p id="error" role="alert"></p><p id="count" aria-live="polite"></p><ul id="tasks"></ul>
+    <p id="empty">Tu lista est� lista para empezar. Agrega tu primera tarea.</p>
+  </section>
+  <footer>Node.js + JavaScript � Jenkins + GitHub Actions<br>Los datos se guardan en este navegador.</footer>
+</main><script type="module" src="app.js"></script>
+</body></html>
