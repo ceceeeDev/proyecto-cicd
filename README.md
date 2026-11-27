@@ -12,7 +12,7 @@ npm run deploy
 npm start
 ```
 
-Abrir http://127.0.0.1:3000. La construcción copia los módulos y recursos estáticos a `dist/`. La simulación verifica los archivos y los copia a `deploy-preview/`, con un manifiesto que identifica el ambiente de pruebas. No publica en un servidor.
+Abrir http://127.0.0.1:3000. También se puede abrir `dist/index.html` directamente en el navegador. La construcción copia los módulos y recursos estáticos a `dist/` e integra el CSS y JavaScript en el HTML para permitir esta vista sin servidor. La simulación verifica los archivos y los copia a `deploy-preview/`, con un manifiesto que identifica el ambiente de pruebas. No publica en un servidor.
 
 ## Pruebas
 
